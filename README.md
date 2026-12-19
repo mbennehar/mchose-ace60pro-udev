@@ -32,6 +32,10 @@ ls -l /dev/hidraw*
 
 The keyboard's `hidraw` devices should show a `+` ACL (e.g. `crw-rw----+`).
 
+## AI Disclaimer
+
+This repository (including the udev rule troubleshooting, `PKGBUILD`, install script, and documentation) was created with assistance from **Google Antigravity** (using **Gemini Helium**). All files were tested and verified locally with an MCHOSE Ace 60 Pro keyboard.
+
 ## License
 
-[MIT](LICENSE)
+[WTFPL](LICENSE) — do what the fuck you want to.
